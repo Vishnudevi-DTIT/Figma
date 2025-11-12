@@ -1,0 +1,185 @@
+/* .Faq-heading {
+  position: relative;
+  display: inline-block; 
+  color: #37ACE2 !important;
+  font-family: "Poppins" !important;
+  font-size: 43px; 
+  text-align: center;
+}
+
+
+.Faq-heading::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  bottom: -10px;
+  left: 50%;             
+  transform: translateX(-50%); 
+  background-color: #D7DE36;
+}
+
+
+
+img.doctor-img {
+  position: relative;
+  z-index: 2; 
+  
+  border-radius: 45px !important;
+ 
+}
+
+
+.person-img {
+  z-index: 3; 
+  bottom: -70px;
+  transform: translate(-100%); 
+  border-radius: 15px;
+ border: 14px solid #fff; 
+ 
+}
+
+.Main {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  font-family: "Poppins", sans-serif;
+  color: #000;
+}
+
+
+
+@media (max-width: 768px) {
+  .person-img {
+    width: 60% !important;
+    transform: translate(-5%, -10%);
+  }
+}
+ */
+
+ /* 🌟 Heading */
+.Faq-heading {
+  position: relative;
+  display: inline-block;
+  color: #37ace2 !important;
+  font-family: "Poppins" !important;
+  font-size: 43px;
+  text-align: center;
+}
+
+.Faq-heading::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #d7de36;
+}
+
+/* 🧠 Accordion */
+.accordion-button {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.accordion-body {
+  font-family: "Poppins";
+  font-size: 16px;
+  color: #555;
+}
+
+/* 🩺 Image Wrapper */
+.faq-image-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+}
+
+/* 👩‍⚕️ Doctor Image */
+.doctor-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  border-radius: 40px !important;
+  height: auto;
+  object-fit: cover;
+}
+
+/* 💆 Person Image */
+.person-img {
+  z-index: 3;
+  bottom: -50px;
+  right: -40px;
+  width: 75%;
+  border: 10px solid #fff;
+  border-radius: 20px;
+  transform: translate(10%, 10%);
+  height: auto;
+  max-height: 400px;
+}
+
+/* 💻 Tablet */
+@media (max-width: 992px) {
+  .Faq-heading {
+    font-size: 35px;
+  }
+
+  .doctor-img {
+    max-width: 90%;
+  }
+
+  .person-img {
+    width: 65%;
+    right: -20px;
+    bottom: -30px;
+    transform: translate(5%, 5%);
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  .faq-section {
+    overflow-x: hidden; /* ❌ Prevents horizontal scroll */
+  }
+
+  .faq-image-wrapper {
+    max-width: 100%;
+    width: 100%;
+    text-align: center;
+  }
+
+  .doctor-img {
+    width: 85%;
+    border-radius: 20px !important;
+  }
+
+  .person-img {
+    position: relative !important;
+    display: block;
+    width: 70%;
+    margin: -40px auto 0 auto;
+    border: 8px solid #fff;
+    transform: none;
+  }
+}
+
+/* 📲 Small Phones */
+@media (max-width: 480px) {
+  .Faq-heading {
+    font-size: 28px;
+  }
+
+  .doctor-img {
+    width: 90%;
+    border-radius: 15px !important;
+  }
+
+  .person-img {
+    width: 80%;
+    margin-top: -25px;
+  }
+}
